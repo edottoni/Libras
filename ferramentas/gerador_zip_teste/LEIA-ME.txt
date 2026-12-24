@@ -1,0 +1,33 @@
+GERADOR DO ZIP DE TESTE DO LIB
+==============================
+
+Para que serve
+  Cria um ZIP no formato que o próprio app exporta, cheio de dados fictícios, para você testar
+  IMPORTAR, a permanência dos dados, listas grandes, busca, prática, gramática e teoria sem criar conteúdo à mão.
+  As fotos e os vídeos são imagens geradas (a palavra sobre um fundo colorido). Não são sinais reais.
+
+O que precisa (no computador, não no celular)
+  - Python 3.9 ou mais novo
+  - pip install pillow numpy
+  - ffmpeg instalado e no PATH (só para gerar os vídeos; sem ele o ZIP sai sem vídeos)
+
+Como usar
+  python gerar_zip_teste_lib.py                       -> perfil médio, uns 150 MB
+  python gerar_zip_teste_lib.py --perfil pequeno      -> uns 45 MB
+  python gerar_zip_teste_lib.py --perfil grande       -> 1,3 GB (mais de 1 GB)
+  python gerar_zip_teste_lib.py --perfil grande --alvo-mb 3000    -> 3 GB
+  python validar_zip.py Lib_teste_completo.zip        -> confere o ZIP (manifesto, mídias, TXT)
+
+Depois, copie o ZIP para o celular e importe em  Início > menu ⋮ > Importar e exportar.
+
+O que vem no perfil médio
+  392 sinais (44 compostos, 23 contextos, homônimos como Banco, Manga, Vela, Cabo, Peixe, Laranja),
+  725 fotos e vídeos de sinais, 10 exercícios com 466 questões (326 mídias, material de apoio, dicas),
+  Gramática prática e teórica com 192 questões (fácil, médio e difícil), materiais em texto formatado e vídeos,
+  15 blocos de Teoria (textos formatados e cartões de vídeo com miniatura) em pastas e subpastas.
+
+Perfil grande
+  Acrescenta pastas "Carga NN" com sinais que têm vídeos HD pesados, até chegar ao tamanho pedido.
+
+Observação
+  Os vídeos do YouTube dos cartões são endereços inventados: tocar neles abre o YouTube, mas o vídeo não existe.

@@ -1,0 +1,24 @@
+[Apoio] Material de apoio: Saudações do dia a dia. Estes exercícios são fictícios e servem para testar o app. Leia a pergunta, observe a imagem (quando houver) e escolha a alternativa.\nContextos: Saudações, Perguntas e pronomes.
+
+[E1]
+[Pergunta] Qual é o nome do sinal mostrado na imagem?
+[correta] Tudo bem
+[1errada] Sempre
+[2errada] Sinal-nome
+[3errada] Suco
+[1dica] Pense no contexto Saudações.
+[2dica] O nome começa com “T”.
+
+[Pergunta] Em qual contexto aparece o sinal de “Como”?
+[correta] Perguntas e pronomes
+[1errada] Transporte
+[2errada] Emoções
+[3errada] Família
+[1dica] O sinal fica numa das pastas de vocabulário.
+
+[Pergunta] Qual é a classe gramatical de “Ele” (primeiro significado)?
+[correta] Pronome
+[1errada] Outro
+[2errada] Advérbio
+[3errada] Verbo
+[1dica] Pense no que o sinal expressa: coisa, ação ou qualidade.

@@ -1,0 +1,27 @@
+[TIPO_ARQUIVO] TEORIA_LIBRAS
+[VERSAO_FORMATO] 1
+[NOME_PASTA] Teoria 01 - Fundamentos
+
+[INICIO_BLOCO] 
+[ID] 46cc55ba-6a3f-4e4f-bb8f-49a21a9b6777
+[TIPO] TEXTO
+[TITULO] O que é Libras?
+[CONTEUDO] [LIBTEXTO=1]\n[#T1]"O que é Libras?"\n"A "[NEGRITO]"Língua Brasileira de Sinais"" é uma língua visual-espacial, com gramática própria."\n[#LISTA]"Usa as mãos, o corpo e o rosto."\n[#LISTA]"Não é português sinalizado."\n[#LISTA][ITALICO]"Cada país tem a sua língua de sinais."
+[URL] 
+[ID_VIDEO] 
+[TITULO_MANUAL] 0
+[MINIATURA] 
+[FAVORITO] 1
+[FIM_BLOCO] 
+
+[INICIO_BLOCO] 
+[ID] 592b0566-6a2e-4ab3-9027-8d6b5dfcefa2
+[TIPO] VIDEO
+[TITULO] Introdução à Libras - aula 1
+[CONTEUDO] 
+[URL] https://www.youtube.com/watch?v=isfZIzOMhnZ
+[ID_VIDEO] isfZIzOMhnZ
+[TITULO_MANUAL] 1
+[MINIATURA] isfZIzOMhnZ.jpg
+[FAVORITO] 1
+[FIM_BLOCO] 

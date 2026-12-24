@@ -1,0 +1,160 @@
+[TIPO_ARQUIVO] GRAMATICA_LIBRAS
+[VERSAO_FORMATO] 1
+[ESCOPO] PASTA
+[NOME_PASTA] Gramática de teste
+
+
+[INICIO_MODO] 
+[CHAVE] BASICO
+[INICIO_MATERIAL] 
+[ID] d50e2fdb-524f-43b3-acc1-9aaf0b19c2ca
+[TIPO] TEXTO
+[TITULO] Gramática prática - O que é Libras?
+[CONTEUDO] [LIBTEXTO=1]\n[#T1]"O que é Libras?"\n"A "[NEGRITO]"Língua Brasileira de Sinais"" é uma língua visual-espacial, com gramática própria."\n[#LISTA]"Usa as mãos, o corpo e o rosto."\n[#LISTA]"Não é português sinalizado."\n[#LISTA][ITALICO]"Cada país tem a sua língua de sinais."
+[URL] 
+[ID_VIDEO] 
+[TITULO_MANUAL] 0
+[MINIATURA] 
+[FAVORITO] 1
+[FIM_MATERIAL] 
+[INICIO_MATERIAL] 
+[ID] 02b58fab-0763-49df-b027-862822e8f3d6
+[TIPO] VIDEO
+[TITULO] Introdução à Libras - aula 1
+[CONTEUDO] 
+[URL] https://www.youtube.com/watch?v=NNknoEmiyCA
+[ID_VIDEO] NNknoEmiyCA
+[TITULO_MANUAL] 1
+[MINIATURA] NNknoEmiyCA.jpg
+[FAVORITO] 0
+[FIM_MATERIAL] 
+[INICIO_EXERCICIO] 
+[ID] fb124e14-39c0-4d00-9356-8c7ac6eeed53
+[NOME] Frases Facil 1
+[DIFICULDADE] FACIL
+[EMBARALHAR] 1
+[QUANTIDADE_ALVO] 
+[INICIO_QUESTAO] 
+[ID] 7f652fd6-f734-42c4-a397-a9573e3248a8
+[FRASE_PORTUGUES] Você compra um sapato.
+[INSTRUCAO] Monte a frase em Libras tocando nas peças na ordem.
+[EXPLICACAO] A ordem pode variar conforme o contexto; as ordens aceitas aparecem nas respostas cadastradas.
+[DICA] Comece pela pessoa.
+[DICA] Em Libras, o verbo costuma vir depois do objeto.
+[OBSERVACAO_RESPONSAVEL] Questão de teste gerada automaticamente.
+[INICIO_PECA] 
+[ID] 0a48ef00-9b1a-410a-99a3-8386c36b5c0f
+[TEXTO] VOCÊ
+[CATEGORIA] Pessoa
+[DISTRATOR] 0
+[FIM_PECA] 
+[INICIO_PECA] 
+[ID] 32791197-4e33-4d13-9664-da1c6f024faf
+[TEXTO] SAPATO
+[CATEGORIA] Objeto
+[DISTRATOR] 0
+[FIM_PECA] 
+[INICIO_PECA] 
+[ID] ce45a711-05c5-4056-8d29-560c80af992f
+[TEXTO] COMPRAR
+[CATEGORIA] Verbo
+[DISTRATOR] 0
+[FIM_PECA] 
+[INICIO_PECA] 
+[ID] 0bba82ac-3574-45a5-aa88-6d3f8d37e003
+[TEXTO] CORRER
+[CATEGORIA] Distratora
+[DISTRATOR] 1
+[FIM_PECA] 
+[ORDEM_CORRETA] 0a48ef00-9b1a-410a-99a3-8386c36b5c0f;32791197-4e33-4d13-9664-da1c6f024faf;ce45a711-05c5-4056-8d29-560c80af992f
+[ORDEM_ALTERNATIVA] 0a48ef00-9b1a-410a-99a3-8386c36b5c0f;ce45a711-05c5-4056-8d29-560c80af992f;32791197-4e33-4d13-9664-da1c6f024faf
+[AVALIAR_SEQUENCIA] 1
+[MODO_ESPACIAL] NENHUM
+[AVALIAR_ESPACO] 0
+[REGRA_ESPACIAL] 
+[FIM_QUESTAO]
+[INICIO_QUESTAO] 
+[ID] 07edf01b-e83c-4c44-afd7-1ee995f3fba7
+[FRASE_PORTUGUES] Ele abre a porta.
+[INSTRUCAO] Monte a frase em Libras tocando nas peças na ordem.
+[EXPLICACAO] A ordem pode variar conforme o contexto; as ordens aceitas aparecem nas respostas cadastradas.
+[DICA] Comece pela pessoa.
+[DICA] Em Libras, o verbo costuma vir depois do objeto.
+[OBSERVACAO_RESPONSAVEL] Questão de teste gerada automaticamente.
+[INICIO_PECA] 
+[ID] 7468bf57-1397-4db3-b835-d05808acb548
+[TEXTO] ELE
+[CATEGORIA] Pessoa
+[DISTRATOR] 0
+[FIM_PECA] 
+[INICIO_PECA] 
+[ID] 4cb08475-3c9a-4691-92d5-f9870dad8bdc
+[TEXTO] PORTA
+[CATEGORIA] Objeto
+[DISTRATOR] 0
+[FIM_PECA] 
+[INICIO_PECA] 
+[ID] 0dfc7c1b-9824-4955-bde5-585a0739ceb8
+[TEXTO] ABRIR
+[CATEGORIA] Verbo
+[DISTRATOR] 0
+[FIM_PECA] 
+[INICIO_PECA] 
+[ID] 44f69f4c-5db1-4d62-b877-ec64a623a942
+[TEXTO] VENDER
+[CATEGORIA] Distratora
+[DISTRATOR] 1
+[FIM_PECA] 
+[ORDEM_CORRETA] 7468bf57-1397-4db3-b835-d05808acb548;4cb08475-3c9a-4691-92d5-f9870dad8bdc;0dfc7c1b-9824-4955-bde5-585a0739ceb8
+[ORDEM_ALTERNATIVA] 7468bf57-1397-4db3-b835-d05808acb548;0dfc7c1b-9824-4955-bde5-585a0739ceb8;4cb08475-3c9a-4691-92d5-f9870dad8bdc
+[AVALIAR_SEQUENCIA] 1
+[MODO_ESPACIAL] NENHUM
+[AVALIAR_ESPACO] 0
+[REGRA_ESPACIAL] 
+[FIM_QUESTAO]
+[FIM_EXERCICIO] 
+[FIM_MODO] 
+
+[INICIO_MODO] 
+[CHAVE] ESPACO
+[INICIO_EXERCICIO] 
+[ID] 11523ae5-abae-4f9a-9e2a-12f0d9951826
+[NOME] Espaço Medio 1
+[DIFICULDADE] MEDIO
+[EMBARALHAR] 1
+[QUANTIDADE_ALVO] 
+[INICIO_QUESTAO] 
+[ID] 27de9ebb-4a5e-47f5-98bc-89fcf51daee4
+[FRASE_PORTUGUES] Árvore fica à esquerda de bola.
+[INSTRUCAO] Posicione os referentes no quadro.
+[EXPLICACAO] Posicione árvore à esquerda de bola.
+[DICA] Use o quadro de sinalização.
+[OBSERVACAO_RESPONSAVEL] Questão de teste gerada automaticamente.
+[ORDEM_CORRETA] 
+[AVALIAR_SEQUENCIA] 0
+[MODO_ESPACIAL] RELATIVO
+[AVALIAR_ESPACO] 1
+[REGRA_ESPACIAL] ÁRVORE à esquerda de BOLA
+[INICIO_REFERENTE] 
+[ID] 1ef9761c-0822-4abe-a3ca-a5e8d2fc5eb3
+[TEXTO] ÁRVORE
+[X] 0.5
+[Y] 0.8
+[ZONA] 
+[FIM_REFERENTE] 
+[INICIO_REFERENTE] 
+[ID] e323df62-8106-400d-931b-ab5e889beefd
+[TEXTO] BOLA
+[X] 0.3
+[Y] 0.8
+[ZONA] 
+[FIM_REFERENTE] 
+[INICIO_RELACAO] 
+[ID] c2e4bfa8-584d-44e0-b59b-b0d8b07cd935
+[A] 1ef9761c-0822-4abe-a3ca-a5e8d2fc5eb3
+[RELACAO] LEFT_OF
+[B] e323df62-8106-400d-931b-ab5e889beefd
+[FIM_RELACAO] 
+[FIM_QUESTAO]
+[FIM_EXERCICIO] 
+[FIM_MODO] 

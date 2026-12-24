@@ -1,0 +1,57 @@
+[TIPO_ARQUIVO] SINAIS_LIBRAS
+[VERSAO_FORMATO] 2
+[NOME_PASTA] Sinais de teste
+
+[1sinal] Oi
+[1media] oiftmed1.jpg;oiftmed2.jpg
+[1simples] 1
+[1composto] 
+[1classificação] 10
+[1significados] 1
+[1m.nome] Oi
+[1m.def] Expressão usada para dizer “oi”.
+[1m.ex] Ele disse “oi” ao chegar.
+[1m.cl] 10
+[1m.obs] 
+[1id] 6c692d9f-7313-43a9-accc-c041be9faa85
+[1composto_ids] 
+[1contexto] Saudações
+[1aprendido] 0
+[1observacoes] Sinal fictício para teste.
+[1pasta] Sinais de teste
+
+[2sinal] Olá
+[2media] olaftmed1.jpg;olaftmed2.jpg;olavdmed1.mp4
+[2simples] 1
+[2composto] 
+[2classificação] 10
+[2significados] 1
+[2m.nome] Olá
+[2m.def] Expressão usada para dizer “olá”.
+[2m.ex] Ele disse “olá” ao chegar.
+[2m.cl] 10
+[2m.obs] 
+[2id] 7a3676d6-6994-453a-8444-6b97b61c9132
+[2composto_ids] 
+[2contexto] Saudações
+[2aprendido] 0
+[2observacoes] 
+[2pasta] Sinais de teste
+
+[3sinal] Tchau
+[3media] tchauftmed1.jpg;tchauvdmed1.mp4
+[3simples] 1
+[3composto] 
+[3classificação] 10
+[3significados] 1
+[3m.nome] Tchau
+[3m.def] Expressão usada para dizer “tchau”.
+[3m.ex] Ele disse “tchau” ao chegar.
+[3m.cl] 10
+[3m.obs] Observe a expressão do rosto ao fazer o sinal.
+[3id] 466f005a-9ecd-4158-a04e-d0c0c6c5ad8c
+[3composto_ids] 
+[3contexto] Saudações
+[3aprendido] 0
+[3observacoes] Sinal fictício para teste.
+[3pasta] Sinais de teste
