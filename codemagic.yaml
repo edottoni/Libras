@@ -102,16 +102,36 @@ workflows:
       - *preparar_wrapper
       - name: Testes unitários
         script: |
-          ./gradlew :app:testDebugUnitTest --no-daemon --stacktrace
+          ./gradlew :app:testDebugUnitTest --no-daemon --console=plain > build_testes.log 2>&1
+          STATUS=$?
+          tail -n 3 build_testes.log
+          if [ "$STATUS" -ne 0 ]; then
+            echo "=== ERROS (linhas que começam com 'e:') ==="
+            grep -E "^e: " build_testes.log | sed 's#file://##' | sort -u | head -200
+          fi
+          exit $STATUS
         # Se um teste falhar, o APK ainda é gerado para você poder testar o app.
         ignore_failure: true
       - name: Gerar APK de release
         script: |
-          ./gradlew :app:assembleRelease --no-daemon --stacktrace
+          ./gradlew :app:assembleRelease --no-daemon --stacktrace --console=plain > build_release.log 2>&1
+          STATUS=$?
+          tail -n 5 build_release.log
+          if [ "$STATUS" -ne 0 ]; then
+            echo ""
+            echo "================ ERROS DE COMPILAÇÃO (linhas que começam com 'e:') ================"
+            grep -E "^e: " build_release.log | sed 's#file://##' | sort -u | head -200
+            echo "================ O QUE O GRADLE DISSE QUE DEU ERRADO ================"
+            grep -n -A8 "What went wrong" build_release.log | head -40
+            echo "================ FIM: copie tudo daqui para cima e envie ================"
+          fi
+          exit $STATUS
       - *verificar_assinatura
     artifacts:
       - app/build/outputs/apk/release/*.apk
       - app/build/reports/tests/**/*
+      - build_release.log
+      - build_testes.log
     # Para receber o APK por e-mail, descomente e troque pelo seu endereço:
     # publishing:
     #   email:
