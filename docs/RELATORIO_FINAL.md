@@ -7,7 +7,7 @@ O `applicationId` real continua `br.com.estudos.app` (trocar quebraria a atualiz
 ## Estado da compilação e dos testes (leia primeiro)
 | Item | Estado |
 |---|---|
-| Compilação Android (Gradle/Codemagic) | **Não executada nesta sessão** (não há Android SDK no ambiente em que o código foi escrito). O workflow `android-debug` do Codemagic continua configurado. Se o build falhar, envie o log completo (linhas `e: file:///...`). |
+| Compilação Android (Gradle/Codemagic) | Os builds reais no Codemagic apontaram e já foram corrigidos: `AnimatedVisibility` dentro de `Box` dentro de `Column` (Fx.kt) e colisão entre `var x` e `fun setX()` (LibSettings, SearchViewModel). **O próximo build confirma se o app compila por inteiro.** Antes disso: **não executada nesta sessão** (não há Android SDK no ambiente em que o código foi escrito). O workflow `android-debug` do Codemagic continua configurado. Se o build falhar, envie o log completo (linhas `e: file:///...`). |
 | Camada de domínio (regras, parsers, importação) | **Compilada** com o compilador Kotlin 2.0.21 e **testada**: 148 testes unitários passando (inclui chat, pontuação, grupos da prática, extras, TXT, ZIP, gramática, texto formatado, YouTube). |
 | Planejador de importação real do app | Executado sobre o ZIP de teste médio (156 MB), o pequeno (44 MB) e um de 1,3 GB: lê tudo, **0 avisos e 0 erros**. |
 | Interface (Compose), banco (Room/DAOs), ViewModels | Revisão estática: todos os imports internos resolvem, símbolos novos existem, delimitadores balanceados, APIs conferidas para Compose 1.7 / Material 3 1.3. **Não compilada nem executada**: o checklist de testes cobre isso. |

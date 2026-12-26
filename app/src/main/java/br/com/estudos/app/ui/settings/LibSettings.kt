@@ -32,12 +32,12 @@ object LibSettings {
         themeMode = ThemeMode.values().firstOrNull { it.name == p.getString(KEY_THEME, ThemeMode.AUTO.name) } ?: ThemeMode.AUTO
     }
 
-    fun setExtraAnimations(value: Boolean) {
+    fun updateExtraAnimations(value: Boolean) {
         extraAnimations = value
         prefs?.edit()?.putBoolean(KEY_ANIMATIONS, value)?.apply()
     }
 
-    fun setThemeMode(mode: ThemeMode) {
+    fun updateThemeMode(mode: ThemeMode) {
         themeMode = mode
         prefs?.edit()?.putString(KEY_THEME, mode.name)?.apply()
     }

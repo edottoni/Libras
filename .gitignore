@@ -1,0 +1,18 @@
+*.iml
+.gradle/
+local.properties
+.idea/
+build/
+*/build/
+.DS_Store
+captures/
+.externalNativeBuild
+.cxx
+key.properties
+*.jks
+*.keystore
+
+# Segredos de assinatura: nunca no repositório
+*.p12
+*.pfx
+keystore_backup/

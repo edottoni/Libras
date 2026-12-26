@@ -79,7 +79,7 @@ class SearchViewModel(private val extras: ExtrasRepository) : BaseViewModel() {
         }
     }
 
-    fun setQuery(value: String) {
+    fun updateQuery(value: String) {
         query = value
         applySearch()
     }

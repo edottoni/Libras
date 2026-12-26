@@ -49,6 +49,7 @@ Depois disso, todas as versões futuras atualizam por cima, sem desinstalar e se
 ## Problemas comuns
 | Mensagem ou sintoma | Causa e solução |
 |---|---|
+| O build falha em "Gerar APK de release" com "Compilation error" | É erro de código, não de assinatura. No fim do log do passo aparece o bloco "ERROS DE COMPILAÇÃO" com as linhas `e: arquivo:linha mensagem`. Copie esse bloco inteiro. Os arquivos `build_release.log` e `build_testes.log` também ficam nos artefatos. |
 | Build para com "a keystore não chegou ao build" | O Reference name no Codemagic não é igual ao `android_signing` do YAML, ou a keystore está em outro time/conta. |
 | "Aplicativo não instalado" / "conflito com pacote existente" | O app instalado foi assinado com outra chave (debug ou keystore diferente). Exporte o ZIP, desinstale e instale de novo (veja acima). |
 | "Aplicativo não instalado" com a mesma chave | `VERSION_CODE` igual ou menor que o instalado. Aumente em `version.properties`. |

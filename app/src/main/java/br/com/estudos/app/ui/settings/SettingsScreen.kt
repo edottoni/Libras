@@ -66,7 +66,7 @@ fun SettingsScreen(onBack: () -> Unit, onTransfer: () -> Unit, onHelp: () -> Uni
                         ThemeMode.values().forEach { mode ->
                             FilterChip(
                                 selected = LibSettings.themeMode == mode,
-                                onClick = { LibSettings.setThemeMode(mode) },
+                                onClick = { LibSettings.updateThemeMode(mode) },
                                 label = { Text(mode.label) }
                             )
                         }
@@ -83,7 +83,7 @@ fun SettingsScreen(onBack: () -> Unit, onTransfer: () -> Unit, onHelp: () -> Uni
                         }
                         SquashSwitch(
                             checked = LibSettings.extraAnimations,
-                            onCheckedChange = { LibSettings.setExtraAnimations(it) }
+                            onCheckedChange = { LibSettings.updateExtraAnimations(it) }
                         )
                     }
                 }

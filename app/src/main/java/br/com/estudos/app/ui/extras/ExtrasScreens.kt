@@ -214,7 +214,7 @@ fun SearchScreen(vm: SearchViewModel, onBack: () -> Unit, onOpen: (String) -> Un
             Box(Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 8.dp), contentAlignment = Alignment.CenterEnd) {
                 OutlinedTextField(
                     value = vm.query,
-                    onValueChange = { vm.setQuery(it) },
+                    onValueChange = { vm.updateQuery(it) },
                     label = { Text("Buscar em tudo (offline)", maxLines = 1) },
                     singleLine = true,
                     modifier = Modifier.fillMaxWidth(fraction)
