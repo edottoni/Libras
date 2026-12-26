@@ -284,25 +284,52 @@ fun ContinueLayer(
                 Button(onClick = onContinue, modifier = Modifier.fillMaxWidth().padding(bottom = 8.dp)) { Text(label) }
             }
         }
-        Box(Modifier.fillMaxWidth()) {
-            val blurRadius = if (fx) (7f * dim).dp else 0.dp
-            Box(
-                Modifier
-                    .desaturate(if (fx) dim else 0f)
-                    .then(if (blurRadius.value > 0.1f) Modifier.blur(blurRadius) else Modifier)
-                    .alpha(1f - 0.35f * (if (active && dimBehind) maxOf(dim, if (fx) 0f else 1f) else 0f))
-            ) { content() }
-            if (active) {
-                Box(Modifier.matchParentSize().pointerInput(Unit) { detectTapGestures { } })
-            }
-            if (dimBehind) {
-                AnimatedVisibility(
-                    visible = showButton,
-                    modifier = Modifier.align(Alignment.TopCenter).padding(top = 12.dp),
-                    enter = if (fx) fadeIn() + scaleIn(initialScale = 0.85f) else fadeIn(tween(0))
-                ) {
-                    Button(onClick = onContinue) { Text(label) }
-                }
+        DimmedAnswers(
+            active = active,
+            dimBehind = dimBehind,
+            fx = fx,
+            dim = dim,
+            showButton = showButton,
+            label = label,
+            onContinue = onContinue,
+            content = content
+        )
+    }
+}
+
+/**
+ * Respostas (com cinza e blur quando [dimBehind]) e, por cima, o botão "Continuar".
+ * Fica numa função própria para que o Box não herde o escopo do Column (o AnimatedVisibility do Column não pode ser usado aqui).
+ */
+@Composable
+private fun DimmedAnswers(
+    active: Boolean,
+    dimBehind: Boolean,
+    fx: Boolean,
+    dim: Float,
+    showButton: Boolean,
+    label: String,
+    onContinue: () -> Unit,
+    content: @Composable () -> Unit
+) {
+    Box(Modifier.fillMaxWidth()) {
+        val blurRadius = if (fx) (7f * dim).dp else 0.dp
+        Box(
+            Modifier
+                .desaturate(if (fx) dim else 0f)
+                .then(if (blurRadius.value > 0.1f) Modifier.blur(blurRadius) else Modifier)
+                .alpha(1f - 0.35f * (if (active && dimBehind) maxOf(dim, if (fx) 0f else 1f) else 0f))
+        ) { content() }
+        if (active) {
+            Box(Modifier.matchParentSize().pointerInput(Unit) { detectTapGestures { } })
+        }
+        if (dimBehind) {
+            AnimatedVisibility(
+                visible = showButton,
+                modifier = Modifier.align(Alignment.TopCenter).padding(top = 12.dp),
+                enter = if (fx) fadeIn() + scaleIn(initialScale = 0.85f) else fadeIn(tween(0))
+            ) {
+                Button(onClick = onContinue) { Text(label) }
             }
         }
     }
